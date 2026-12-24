@@ -28,13 +28,13 @@ export function DestinationsSection() {
     <section className="section destinations-section" id="destinations">
       <div className="container">
         <motion.div
-          className="section-divider-heading"
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.6, ease: LUXURY_EASE }}
         >
-          <span>GLOBAL DESTINATIONS</span>
+          <span className="section-eyebrow">GLOBAL DESTINATIONS</span>
+          <h2 className="section-title">Regions We Serve</h2>
         </motion.div>
 
         <div className="destinations-grid">
@@ -42,14 +42,10 @@ export function DestinationsSection() {
             <motion.div
               key={dest.tag}
               className="destination-card"
-              initial={{ opacity: 0, y: 22 }}
+              initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.15 }}
-              transition={{
-                duration: 0.55,
-                delay: index * 0.1,
-                ease: LUXURY_EASE,
-              }}
+              transition={{ duration: 0.55, delay: index * 0.08, ease: LUXURY_EASE }}
             >
               <span className="destination-tag">{dest.tag}</span>
               <h3>{dest.title}</h3>
@@ -61,4 +57,3 @@ export function DestinationsSection() {
     </section>
   );
 }
-

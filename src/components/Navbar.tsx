@@ -4,11 +4,11 @@ import React, { useEffect, useState } from "react";
 import { TrLogo } from "./TrLogo";
 
 const NAV_ITEMS = [
-  { id: "home", label: "Home", href: "#home" },
-  { id: "about", label: "About Us", href: "#about" },
-  { id: "services", label: "Services", href: "#services", hasDropdown: true },
-  { id: "destinations", label: "Destinations", href: "#destinations" },
-  { id: "contact", label: "Contact Us", href: "#contact" },
+  { id: "home", label: "Home", href: "/#home" },
+  { id: "about", label: "About Us", href: "/#about" },
+  { id: "services", label: "Services", href: "/#services", hasDropdown: true },
+  { id: "destinations", label: "Destinations", href: "/#destinations" },
+  { id: "contact", label: "Contact", href: "/#contact" },
 ];
 
 export function Navbar() {
@@ -17,9 +17,7 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => {
-      setIsScrolled(window.scrollY > 12);
-    };
+    const onScroll = () => setIsScrolled(window.scrollY > 12);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -41,10 +39,7 @@ export function Navbar() {
           }
         });
       },
-      {
-        rootMargin: "-40% 0px -50% 0px",
-        threshold: 0.05,
-      }
+      { rootMargin: "-40% 0px -50% 0px", threshold: 0.05 }
     );
 
     elements.forEach((el) => observer.observe(el));
@@ -65,11 +60,12 @@ export function Navbar() {
     <>
       <header className={`site-header ${isScrolled ? "is-scrolled" : ""}`} id="top">
         <div className="container header-inner">
-          <a href="#home" className="brand" aria-label="TR Associates Home">
-            <TrLogo />
-          </a>
-
-          <span className="brand-divider" aria-hidden="true" />
+          <div className="header-left">
+            <span className="header-year">&copy; {new Date().getFullYear()}.</span>
+            <a href="/#home" className="brand" aria-label="TR Associates Home">
+              <TrLogo />
+            </a>
+          </div>
 
           <nav className="desktop-nav" aria-label="Primary Navigation">
             <ul className="nav-list">
@@ -91,12 +87,12 @@ export function Navbar() {
                         </svg>
                       </a>
                       <div className="dropdown-menu">
-                        <a href="#services">HR Consultancy</a>
-                        <a href="#services">Tours &amp; Travels</a>
-                        <a href="#services">Study Abroad</a>
-                        <a href="#services">Document Attestation</a>
-                        <a href="#services">Visa Documentation Services</a>
-                        <a href="#services">Travel Medical Insurance</a>
+                        <a href="/services#hr-consultancy">HR Consultancy</a>
+                        <a href="/services#tours-travels">Tours &amp; Travels</a>
+                        <a href="/services#study-abroad">Study Abroad</a>
+                        <a href="/services#document-attestation">Document Attestation</a>
+                        <a href="/services#document-attestation">Visa Documentation Services</a>
+                        <a href="/services#tours-travels">Travel Medical Insurance</a>
                       </div>
                     </li>
                   );
@@ -124,13 +120,11 @@ export function Navbar() {
             >
               <span />
               <span />
-              <span />
             </button>
           </div>
         </div>
       </header>
 
-      {/* Mobile Slide-In Navigation Drawer */}
       <div
         className={`mobile-backdrop ${mobileOpen ? "is-open" : ""}`}
         onClick={closeMobile}
@@ -147,31 +141,14 @@ export function Navbar() {
           <ul className="mobile-nav-list">
             {NAV_ITEMS.map((item) => (
               <li key={item.id}>
-                <a
-                  href={item.href}
-                  className={`mobile-nav-link ${activeSection === item.id ? "is-active" : ""}`}
-                  onClick={closeMobile}
-                >
+                <a href={item.href} onClick={closeMobile}>
                   {item.label}
                 </a>
               </li>
             ))}
           </ul>
         </nav>
-        <a href="#contact" className="btn btn-primary mobile-cta" onClick={closeMobile}>
-          <span>Get in Touch</span>
-          <svg className="btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path
-              d="M3 8H13M13 8L9 4M13 8L9 12"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
-        </a>
       </aside>
     </>
   );
 }
-

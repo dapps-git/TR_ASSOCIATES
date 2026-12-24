@@ -10,20 +10,19 @@ export function ContactSection() {
     <section className="section contact-section" id="contact">
       <div className="container">
         <motion.div
-          className="section-divider-heading"
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.6, ease: LUXURY_EASE }}
         >
-          <span>CONTACT US</span>
+          <span className="section-eyebrow">CONTACT US</span>
+          <h2 className="section-title">Visit or Reach Our Advisors</h2>
         </motion.div>
 
         <div className="contact-grid">
-          {/* Left Side: Interactive Map */}
           <motion.div
             className="contact-map-card"
-            initial={{ opacity: 0, y: 24 }}
+            initial={{ opacity: 0, y: 22 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.6, ease: LUXURY_EASE }}
@@ -46,29 +45,30 @@ export function ContactSection() {
                 href="https://maps.app.goo.gl/tAwNkSLgpyJPDcqLA?g_st=aw"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn btn-primary btn-sm"
+                className="pill-cta"
               >
-                <span>Open in Google Maps</span>
-                <svg className="btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path
-                    d="M3 8H13M13 8L9 4M13 8L9 12"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
+                <span>Google Maps</span>
+                <span className="pill-cta-circle" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path
+                      d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </span>
               </a>
             </div>
           </motion.div>
 
-          {/* Right Side: Contact Information */}
           <motion.div
             className="contact-info-card"
-            initial={{ opacity: 0, y: 24 }}
+            initial={{ opacity: 0, y: 22 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
-            transition={{ duration: 0.6, delay: 0.12, ease: LUXURY_EASE }}
+            transition={{ duration: 0.6, delay: 0.1, ease: LUXURY_EASE }}
           >
             <h3 className="contact-info-heading">Contact Information</h3>
             <p className="contact-info-sub">
@@ -101,7 +101,13 @@ export function ContactSection() {
                 <span className="contact-item-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none">
                     <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" strokeWidth="1.8" />
-                    <path d="M4 7L12 13L20 7" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                    <path
+                      d="M4 7L12 13L20 7"
+                      stroke="currentColor"
+                      strokeWidth="1.8"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
                   </svg>
                 </span>
                 <div>
@@ -141,20 +147,33 @@ export function ContactSection() {
             </div>
 
             <div className="contact-cta-row">
-              <a href="tel:+917025100020" className="btn btn-primary">
+              <a href="tel:+917025100020" className="pill-cta">
                 <span>Call Now</span>
-                <svg className="btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path
-                    d="M3 8H13M13 8L9 4M13 8L9 12"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
+                <span className="pill-cta-circle" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path
+                      d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </span>
               </a>
-              <a href="mailto:trassociatesinternational@gmail.com" className="btn btn-outline-gold">
+              <a href="mailto:trassociatesinternational@gmail.com" className="pill-cta pill-cta--outline">
                 <span>Send Email</span>
+                <span className="pill-cta-circle" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path
+                      d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </span>
               </a>
             </div>
           </motion.div>
@@ -163,4 +182,3 @@ export function ContactSection() {
     </section>
   );
 }
-

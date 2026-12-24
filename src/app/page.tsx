@@ -14,16 +14,13 @@ import { Footer } from "@/components/Footer";
 export default function HomePage() {
   return (
     <MotionConfig reducedMotion="user">
-      {/* Subtle Floating Background Light Effects */}
-      <div className="ambient-lights" aria-hidden="true">
-        <span className="light-orb light-orb--1" />
-        <span className="light-orb light-orb--2" />
-        <span className="light-orb light-orb--3" />
+      <div className="fixed-logo-watermark" aria-hidden="true">
+        <img src="/images/tr-logo.png" alt="" />
       </div>
 
       <Navbar />
 
-      <main>
+      <main className="page-main">
         <HeroSection />
         <AboutSection />
         <ServicesSection />
@@ -36,4 +33,3 @@ export default function HomePage() {
     </MotionConfig>
   );
 }
-
