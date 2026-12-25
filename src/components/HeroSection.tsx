@@ -84,6 +84,62 @@ export function HeroSection() {
           </motion.div>
         </div>
 
+          <div className="hero-orbit-wrap" aria-hidden="true">
+            <div className="hero-orbit-scene">
+              <svg className="hero-globe-svg" viewBox="0 0 120 120" fill="none">
+                <defs>
+                  <radialGradient id="realBlueOcean" cx="38%" cy="34%" r="68%">
+                    <stop offset="0%" stopColor="#3B8BFF" />
+                    <stop offset="45%" stopColor="#1252B8" />
+                    <stop offset="82%" stopColor="#08286B" />
+                    <stop offset="100%" stopColor="#04153B" />
+                  </radialGradient>
+                  <radialGradient id="globeAtmosphere" cx="50%" cy="50%" r="50%">
+                    <stop offset="75%" stopColor="rgba(59, 139, 255, 0)" />
+                    <stop offset="100%" stopColor="rgba(83, 196, 255, 0.35)" />
+                  </radialGradient>
+                  <clipPath id="globeClip">
+                    <circle cx="60" cy="60" r="34" />
+                  </clipPath>
+                </defs>
+
+                {/* Outer dashed gold orbit */}
+                <circle
+                  cx="60"
+                  cy="60"
+                  r="48"
+                  stroke="rgba(212, 150, 23, 0.5)"
+                  strokeWidth="1.2"
+                  strokeDasharray="4 4"
+                />
+
+                {/* 3D Blue Ocean Sphere */}
+                <circle cx="60" cy="60" r="34" fill="url(#realBlueOcean)" />
+
+                {/* Continents clipped to sphere */}
+                <g clipPath="url(#globeClip)" fill="#7EC8FF" fillOpacity="0.48">
+                  <path d="M35 42C39 36 47 35 51 39C54 42 52 48 48 51C45 53 48 59 45 63C42 66 37 64 35 58C33 52 32 47 35 42Z" />
+                  <path d="M55 33C63 31 74 34 80 41C85 46 84 54 78 57C73 59 71 54 66 55C62 56 64 62 68 65C71 68 68 77 63 79C58 80 54 72 54 65C54 58 50 54 52 47C53 42 51 35 55 33Z" />
+                  <path d="M74 67C79 65 86 68 87 74C88 79 82 83 76 81C72 79 70 70 74 67Z" />
+                  <path d="M39 67C44 68 49 74 47 81C45 87 38 87 35 81C33 75 35 66 39 67Z" />
+                </g>
+
+                {/* Subtle latitude/longitude & atmosphere rim */}
+                <ellipse cx="60" cy="60" rx="18" ry="34" stroke="rgba(255, 255, 255, 0.14)" strokeWidth="0.9" />
+                <line x1="26" y1="60" x2="94" y2="60" stroke="rgba(255, 255, 255, 0.14)" strokeWidth="0.9" />
+                <circle cx="60" cy="60" r="34" fill="url(#globeAtmosphere)" stroke="rgba(126, 200, 255, 0.45)" strokeWidth="1" />
+              </svg>
+              <div className="hero-plane-orbit">
+                <svg className="hero-plane-icon" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M21 16V14L13 9V3.5C13 2.67 12.33 2 11.5 2C10.67 2 10 2.67 10 3.5V9L2 14V16L10 13.5V19L8 20.5V22L11.5 21L15 22V20.5L13 19V13.5L21 16Z"
+                    fill="#D49617"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+
           <div className="hero-train-wrap" aria-label="Services showcase">
             <div className="hero-train-track">
               {[0, 1, 2].map((dup) => (
@@ -98,19 +154,6 @@ export function HeroSection() {
               ))}
             </div>
           </div>
-
-          <hr className="hero-rule" />
-
-        <div className="hero-sub-bar">
-          <div className="hero-tagline-pair">
-            <span>GLOBAL MOBILITY.</span>
-            <span>TRUSTED PRECISION.</span>
-          </div>
-          <p className="hero-sub-copy">
-            Helping skilled professionals, students, and international travelers navigate visas, admissions, and
-            attestation with complete transparency.
-          </p>
-        </div>
         </div>
 
         {/* Rounded Editorial Visual Banner */}

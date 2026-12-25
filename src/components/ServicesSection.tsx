@@ -60,12 +60,7 @@ export function ServicesSection() {
         <div className="services-header-grid">
           <div className="services-header-left">
             <span className="section-eyebrow">OUR SERVICES</span>
-            <h2 className="section-title">Core Global Solutions</h2>
           </div>
-
-          <p className="services-header-desc">
-            Dedicated specialists for overseas hiring, admissions, visas, and travel insurance.
-          </p>
 
           <Link href="/services" className="pill-cta">
             <span>Explore All Services</span>
