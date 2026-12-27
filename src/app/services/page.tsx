@@ -15,7 +15,7 @@ const DETAILED_SERVICES = [
     title: "HR Consultancy",
     image: "/images/service-hr.jpg",
     description:
-      "Strategic overseas recruitment, skilled and executive placement, employer compliance, and end-to-end workforce mobilization tailored to international industry standards.",
+      "Strategic recruitment, skilled and executive placement, employer compliance, and end-to-end workforce mobilization tailored to industry standards.",
   },
   {
     num: "02",
@@ -31,7 +31,7 @@ const DETAILED_SERVICES = [
     title: "Study Abroad",
     image: "/images/service-study.jpg",
     description:
-      "End-to-end overseas admissions guidance, global university selection, scholarship and SOP support, student visa filing, and pre-departure orientation.",
+      "End-to-end admissions guidance, university selection, scholarship and SOP support, student visa filing, and pre-departure orientation.",
   },
   {
     num: "04",

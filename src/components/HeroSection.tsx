@@ -60,7 +60,7 @@ export function HeroSection() {
             transition={{ duration: 0.6, delay: 0.14, ease: LUXURY_EASE }}
           >
             <p>
-              End-to-end advisory for overseas careers, university admissions, curated travel, and official attestation.
+              End-to-end advisory for careers, university admissions, curated travel, and official attestation.
             </p>
             <div className="hero-cta-group">
               <a href="#contact" className="pill-cta">

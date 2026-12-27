@@ -11,9 +11,9 @@ const SERVICES = [
     num: "01",
     slug: "hr-consultancy",
     title: "HR Consultancy",
-    subtitle: "Overseas recruitment & workforce mobilization",
+    subtitle: "Recruitment & workforce mobilization",
     image: "/images/service-hr.jpg",
-    imageAlt: "HR Consultancy and overseas talent recruitment",
+    imageAlt: "HR Consultancy and talent recruitment",
   },
   {
     num: "02",
