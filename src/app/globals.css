@@ -1534,26 +1534,23 @@ button {
 .footer-social-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 12px;
   margin-top: 16px;
 }
 
-.footer-social-link {
-  font-family: var(--font-display);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  color: #f2c94c;
-  border: 1px solid rgba(242, 201, 76, 0.35);
-  border-radius: 3px;
-  padding: 5px 11px;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+.footer-social-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.footer-social-link:hover {
-  background: #f2c94c;
-  color: var(--ink-primary);
-  border-color: #f2c94c;
+.footer-social-icon-btn:hover {
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
 }
 
 .footer-col h4 {

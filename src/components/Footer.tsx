@@ -40,17 +40,21 @@ export function Footer() {
                 href="https://www.instagram.com/associates.tr/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="footer-social-link"
+                className="footer-social-icon-btn"
+                aria-label="Instagram @associates.tr"
+                title="Instagram @associates.tr"
               >
-                Instagram (@associates.tr)
+                <img src="/images/instagram-icon.png" alt="Instagram" className="floating-social-img floating-social-img--insta" />
               </a>
               <a
                 href="https://wa.me/917025100020"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="footer-social-link"
+                className="footer-social-icon-btn"
+                aria-label="WhatsApp +91 7025100020"
+                title="WhatsApp +91 7025100020"
               >
-                WhatsApp
+                <img src="/images/whatsapp-icon.png" alt="WhatsApp" className="floating-social-img floating-social-img--whatsapp" />
               </a>
             </div>
           </div>
@@ -120,7 +124,7 @@ export function Footer() {
               </li>
               <li>
                 <a href="https://maps.app.goo.gl/tAwNkSLgpyJPDcqLA?g_st=aw" target="_blank" rel="noopener noreferrer">
-                  Meppadathil Building, Velimukku (PO), Padikkal, Kerala 676317
+                  Meppadathil Building, Velimukku (PO), Padikkal, Malappuram District, Kerala 676317
                 </a>
               </li>
             </ul>
@@ -129,7 +133,7 @@ export function Footer() {
 
         <div className="container footer-bottom">
           <p>&copy; {new Date().getFullYear()} TR Associates. All rights reserved.</p>
-          <p>Padikkal, Velimukku &middot; Kerala, India</p>
+          <p>Padikkal, Velimukku, Malappuram District &middot; Kerala, India</p>
         </div>
       </footer>
     </>
