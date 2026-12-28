@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   title: "TR Associates | Your Trusted Partner for Global Opportunities",
   description:
     "Expert solutions in HR Consultancy, Tours & Travels, Study Abroad, Document Attestation, Visa Documentation Services, and Travel Medical Insurance.",
+  icons: {
+    icon: "/images/tr-logo.png",
+    apple: "/images/tr-logo.png",
+  },
 };
 
 export default function RootLayout({

@@ -35,6 +35,24 @@ export function Footer() {
               Expert consultancy in HR Recruitment, Tours &amp; Travels, Study Abroad, Document
               Attestation, Visa Documentation Services, and Travel Medical Insurance.
             </p>
+            <div className="footer-social-links" aria-label="Social Media">
+              <a
+                href="https://www.instagram.com/associates.tr/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer-social-link"
+              >
+                Instagram (@associates.tr)
+              </a>
+              <a
+                href="https://wa.me/917025100020"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer-social-link"
+              >
+                WhatsApp
+              </a>
+            </div>
           </div>
 
           <div className="footer-col">
@@ -90,6 +108,12 @@ export function Footer() {
               </li>
               <li>
                 <a href="tel:+917025100021">+91 7025100021</a>
+              </li>
+              <li>
+                <a href="tel:+917025100024">+91 7025100024</a>
+              </li>
+              <li>
+                <a href="tel:04942400725">0494 2400725</a>
               </li>
               <li>
                 <a href="mailto:trassociatesinternational@gmail.com">trassociatesinternational@gmail.com</a>
