@@ -11,11 +11,7 @@ export function FloatingSocials() {
         aria-label="Follow TR Associates on Instagram"
         title="Instagram @associates.tr"
       >
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" strokeWidth="2" />
-          <circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth="2" />
-          <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
-        </svg>
+        <img src="/images/instagram-icon.png" alt="Instagram" className="floating-social-img floating-social-img--insta" />
       </a>
 
       <a
@@ -26,9 +22,8 @@ export function FloatingSocials() {
         aria-label="Chat with TR Associates on WhatsApp"
         title="WhatsApp +91 7025100020"
       >
-        <img src="/images/whatsapp-icon.jpg" alt="WhatsApp" className="floating-whatsapp-img" />
+        <img src="/images/whatsapp-icon.png" alt="WhatsApp" className="floating-social-img floating-social-img--whatsapp" />
       </a>
     </div>
   );
 }
-
