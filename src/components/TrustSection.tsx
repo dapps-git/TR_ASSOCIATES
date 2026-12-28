@@ -23,7 +23,7 @@ export function TrustSection() {
 
           <div className="trust-pillars-grid">
             <div className="trust-pillar">
-              <strong>International Reach</strong>
+              <strong>Global Reach</strong>
               <p>Connecting talent, students, and travelers across GCC, Europe, UK, and beyond.</p>
             </div>
             <div className="trust-pillar">

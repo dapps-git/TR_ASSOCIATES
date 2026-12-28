@@ -19,7 +19,7 @@ const DESTINATIONS = [
   {
     tag: "North America & Oceania",
     title: "Canada, USA & Australia",
-    description: "University pathways, apostille legalization, and curated international travel support.",
+    description: "University pathways, apostille legalization, and curated travel support.",
   },
 ];
 

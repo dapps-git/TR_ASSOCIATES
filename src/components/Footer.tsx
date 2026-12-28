@@ -32,7 +32,7 @@ export function Footer() {
               </div>
             </div>
             <p className="footer-summary">
-              Expert international consultancy in HR Recruitment, Tours &amp; Travels, Study Abroad, Document
+              Expert consultancy in HR Recruitment, Tours &amp; Travels, Study Abroad, Document
               Attestation, Visa Documentation Services, and Travel Medical Insurance.
             </p>
           </div>

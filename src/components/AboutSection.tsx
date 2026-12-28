@@ -44,7 +44,7 @@ export function AboutSection() {
           transition={{ duration: 0.65, delay: 0.1, ease: LUXURY_EASE }}
         >
           <p className="about-lead">
-            Based in Padikkal, Kerala, TR Associates is a premier international consultancy delivering trusted,
+            Based in Padikkal, Kerala, TR Associates is a premier consultancy delivering trusted,
             end-to-end solutions for career mobility, education, curated travel, and official document
             legalization.
           </p>

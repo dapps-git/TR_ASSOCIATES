@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { FloatingSocials } from "@/components/FloatingSocials";
 
 export const metadata: Metadata = {
   title: "TR Associates | Your Trusted Partner for Global Opportunities",
@@ -22,7 +23,10 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <FloatingSocials />
+      </body>
     </html>
   );
 }

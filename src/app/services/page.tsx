@@ -23,7 +23,7 @@ const DETAILED_SERVICES = [
     title: "Tours & Travels",
     image: "/images/service-travel.jpg",
     description:
-      "Curated international and domestic holiday packages, global flight ticketing, corporate itinerary management, and comprehensive Travel Medical Insurance.",
+      "Curated holiday packages, global flight ticketing, corporate itinerary management, and comprehensive Travel Medical Insurance.",
   },
   {
     num: "03",

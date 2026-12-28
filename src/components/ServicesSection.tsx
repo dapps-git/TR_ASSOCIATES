@@ -21,7 +21,7 @@ const SERVICES = [
     title: "Tours & Travels",
     subtitle: "Flight ticketing, holidays & travel medical insurance",
     image: "/images/service-travel.jpg",
-    imageAlt: "International Tours and Travels",
+    imageAlt: "Tours and Travels",
   },
   {
     num: "03",
