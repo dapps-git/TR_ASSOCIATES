@@ -32,8 +32,8 @@ export function Footer() {
               </div>
             </div>
             <p className="footer-summary">
-              Expert consultancy in HR Recruitment, Tours &amp; Travels, Study Abroad, Document
-              Attestation, Visa Documentation Services, and Travel Medical Insurance.
+              Leading HR Consultancy specializing in recruitment and workforce solutions, alongside Tours &amp;
+              Travels, Education Guidance, Document Attestation, Visa Documentation, and Travel Medical Insurance.
             </p>
             <div className="footer-social-links" aria-label="Social Media">
               <a
@@ -90,7 +90,7 @@ export function Footer() {
                 <a href="/services#tours-travels">Tours &amp; Travels</a>
               </li>
               <li>
-                <a href="/services#study-abroad">Study Abroad</a>
+                <a href="/services#education-guidance">Education Guidance</a>
               </li>
               <li>
                 <a href="/services#document-attestation">Document Attestation</a>

@@ -27,11 +27,11 @@ const DETAILED_SERVICES = [
   },
   {
     num: "03",
-    slug: "study-abroad",
-    title: "Study Abroad",
+    slug: "education-guidance",
+    title: "Education Guidance",
     image: "/images/service-study.jpg",
     description:
-      "End-to-end admissions guidance, university selection, scholarship and SOP support, student visa filing, and pre-departure orientation.",
+      "End-to-end admissions guidance, university selection, scholarship and SOP support, visa filing, and pre-departure orientation.",
   },
   {
     num: "04",

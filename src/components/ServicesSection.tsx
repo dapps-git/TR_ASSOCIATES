@@ -25,11 +25,11 @@ const SERVICES = [
   },
   {
     num: "03",
-    slug: "study-abroad",
-    title: "Study Abroad",
-    subtitle: "University admissions, scholarships & student visas",
+    slug: "education-guidance",
+    title: "Education Guidance",
+    subtitle: "University admissions, scholarships & student support",
     image: "/images/service-study.jpg",
-    imageAlt: "Study Abroad university campus",
+    imageAlt: "Education Guidance university campus",
   },
   {
     num: "04",

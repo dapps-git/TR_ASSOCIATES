@@ -3,9 +3,9 @@ import "./globals.css";
 import { FloatingSocials } from "@/components/FloatingSocials";
 
 export const metadata: Metadata = {
-  title: "TR Associates | Your Trusted Partner for Global Opportunities",
+  title: "TR Associates | Premier HR Consultancy & Workforce Solutions",
   description:
-    "Expert solutions in HR Consultancy, Tours & Travels, Study Abroad, Document Attestation, Visa Documentation Services, and Travel Medical Insurance.",
+    "Premier HR Consultancy in Kerala delivering strategic recruitment, talent acquisition, and workforce solutions, alongside travel, education guidance, and document attestation.",
   icons: {
     icon: "/images/tr-logo.png",
     apple: "/images/tr-logo.png",

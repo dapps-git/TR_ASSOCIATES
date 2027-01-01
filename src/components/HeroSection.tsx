@@ -9,7 +9,7 @@ const LUXURY_EASE = [0.22, 1, 0.36, 1] as const;
 const HERO_PILLS = [
   { label: "HR Consultancy", href: "/services#hr-consultancy" },
   { label: "Tours & Travels", href: "/services#tours-travels" },
-  { label: "Study Abroad", href: "/services#study-abroad" },
+  { label: "Education Guidance", href: "/services#education-guidance" },
   { label: "Document Attestation", href: "/services#document-attestation" },
 ];
 
@@ -17,7 +17,7 @@ const HERO_TRAIN_CARDS = [
   { label: "HR Consultancy", image: "/images/train-hr.jpg", href: "/services#hr-consultancy" },
   { label: "Tours & Travels", image: "/images/train-travel.jpg", href: "/services#tours-travels" },
   { label: "Documentation", image: "/images/train-docs.jpg", href: "/services#document-attestation" },
-  { label: "Study Abroad", image: "/images/train-study.jpg", href: "/services#study-abroad" },
+  { label: "Education Guidance", image: "/images/train-study.jpg", href: "/services#education-guidance" },
 ];
 
 export function HeroSection() {
@@ -37,10 +37,10 @@ export function HeroSection() {
             PARTNER FOR
             <br />
             <span className="hero-title-accent-row">
-              <span className="hero-sky-badge" aria-label="Premier Global Consultancy from Kerala, India">
+              <span className="hero-sky-badge" aria-label="Premier HR Consultancy in Kerala, India">
                 <span className="hero-sky-badge-main">
-                  <span>GLOBAL CONSULTANCY</span>
-                  <span>HR · STUDY · TRAVEL · VISA</span>
+                  <span>HR CONSULTANCY</span>
+                  <span>TALENT · WORKFORCE · ADVISORY</span>
                 </span>
                 <span className="hero-sky-badge-bars" aria-hidden="true">
                   <span />
@@ -60,7 +60,8 @@ export function HeroSection() {
             transition={{ duration: 0.6, delay: 0.14, ease: LUXURY_EASE }}
           >
             <p>
-              End-to-end advisory for careers, university admissions, curated travel, and official attestation.
+              Premier HR Consultancy delivering strategic recruitment and workforce solutions, alongside travel,
+              education guidance, and documentation support.
             </p>
             <div className="hero-cta-group">
               <a href="#contact" className="pill-cta">
@@ -198,9 +199,8 @@ export function HeroSection() {
           </div>
 
           <p className="hero-bottom-desc">
-            From HR Consultancy and Study Abroad admissions to Embassy Attestation, Apostille legalization, Visa
-            Documentation Services, and Travel Medical Insurance — TR Associates delivers transparent, compliant guidance
-            from Kerala to the world.
+            With HR Consultancy at our core, TR Associates delivers transparent recruitment, workforce planning,
+            education guidance, travel support, and document attestation from Kerala.
           </p>
         </div>
       </div>

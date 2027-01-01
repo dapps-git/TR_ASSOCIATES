@@ -14,7 +14,7 @@ const DESTINATIONS = [
   {
     tag: "Europe & UK",
     title: "United Kingdom, Germany & Schengen",
-    description: "Study abroad admissions, Schengen visa documentation, and travel medical insurance.",
+    description: "Education admissions guidance, Schengen visa documentation, and travel medical insurance.",
   },
   {
     tag: "North America & Oceania",

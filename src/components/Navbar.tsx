@@ -89,7 +89,7 @@ export function Navbar() {
                       <div className="dropdown-menu">
                         <a href="/services#hr-consultancy">HR Consultancy</a>
                         <a href="/services#tours-travels">Tours &amp; Travels</a>
-                        <a href="/services#study-abroad">Study Abroad</a>
+                        <a href="/services#education-guidance">Education Guidance</a>
                         <a href="/services#document-attestation">Document Attestation</a>
                         <a href="/services#document-attestation">Visa Documentation Services</a>
                         <a href="/services#tours-travels">Travel Medical Insurance</a>
