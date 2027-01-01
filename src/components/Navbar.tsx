@@ -7,7 +7,6 @@ const NAV_ITEMS = [
   { id: "home", label: "Home", href: "/#home" },
   { id: "about", label: "About Us", href: "/#about" },
   { id: "services", label: "Services", href: "/#services", hasDropdown: true },
-  { id: "destinations", label: "Destinations", href: "/#destinations" },
   { id: "contact", label: "Contact", href: "/#contact" },
 ];
 
